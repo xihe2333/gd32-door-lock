@@ -1,0 +1,37 @@
+# Keil 编译产物
+project/Objects/
+project/Listings/
+project/RTE/
+project/*.uvguix.*
+project/*.uvoptx
+project/build.log
+
+# 编译中间文件
+*.axf
+*.o
+*.d
+*.crf
+*.lst
+*.dep
+*.lnp
+*.map
+*.sct
+*.htm
+*.build_log.htm
+*.iex
+*.tra
+
+# 备份文件
+*.bak-*
+*.bak
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 其他
+Hardware/
+doc/
+.vscode/
